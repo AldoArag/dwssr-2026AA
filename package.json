@@ -1,0 +1,12 @@
+{
+  "name": "dwssr-2026aa",
+  "version": "1.0.0",
+  "description": "Proyecto de la materia de DWSSR 2026A ITGAM",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
